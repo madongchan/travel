@@ -184,6 +184,9 @@ details.todo ul{margin:6px 0 0;padding-left:20px;font-size:14px}
 .stop .body{min-width:0}
 .guides,.book-list{grid-template-columns:minmax(0,1fr)}
 .guide,.book-item{min-width:0;overflow-x:auto}
+.pay{font-size:13px;margin:4px 0 6px!important;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.py{border-radius:99px;padding:1px 8px;border:1px solid var(--line);background:var(--card)}
+.py.ok{border-color:#2e9e5b;color:#1f7a44}.py.no{border-color:#d9534f;color:#b52b27}.py.mid{color:var(--muted)}
 /* inline route legs */
 .leg{display:grid;grid-template-columns:52px 22px 1fr;gap:0 10px;padding:0 0 22px}
 .leg .dot{width:8px;height:8px;border:0;background:var(--line);margin-top:10px}
@@ -239,6 +242,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <h1>우리 둘의 홍콩</h1>
       <p class="dates">2026년 12월 5일(토) – 7일(월), 2박 3일</p>
       <p class="rate">💱 금액은 원화로 표시했어요 · 1홍콩달러 = 약 171원 (2026년 11월 29일 기준) · 현지 금액은 괄호 안</p>
+      <p class="rate paysum">💳 결제는 <strong>옥토퍼스 1장</strong>(교통·편의점) + <strong>비자 컨택리스 카드 1장</strong>(예비, 트래블로그 등) + <strong>현금 조금</strong>(로컬 식당·택시) · 장소마다 아래 💳 줄 확인 · <a href="#guide-pay">자세히</a></p>
       <figure class="hero-photo" style="margin:0 0 16px" data-wiki="Avenue_of_Stars,_Hong_Kong">
         <img alt="빅토리아 항구 야경" loading="eager">
         <figcaption class="credit"></figcaption>
@@ -288,7 +292,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <div class="links"><a href="https://mobile.citybus.com.hk/nwp3/?f=1&ds=A21&dsmode=1&l=1" target="_blank" rel="noopener">A21 공식 노선·요금</a><a href="https://www.ymcahk.org.hk/thesalisbury/en/airport_transfer/index.html" target="_blank" rel="noopener">숙소 공식 공항 이동 안내</a></div>
       <details class="vid" data-yt="z87Exh9Qoxw" data-start="12"><summary>영상: 공항 → 침사추이 실제 이동</summary><div class="yt"></div><span class="credit">YouTube · Serene Travelog 서린 트래블로그 (2025.12)</span></details>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m bus">버스</b> 공항 → 숙소 (A21) · 약 70–80분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Hong%20Kong%20International%20Airport%20Terminal%201&amp;daddr=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hong%20Kong%20International%20Airport%20Terminal%201&amp;destination=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m bus">버스</b> 공항 → 숙소 (A21) · 약 70–80분</p><p class="pay">💳 결제: <span class="py ok">옥토퍼스 ⭕</span> <span class="py ok">비자 컨택리스 ⭕</span> <span class="py mid">현금 (거스름돈 없음)</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Hong%20Kong%20International%20Airport%20Terminal%201&amp;daddr=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hong%20Kong%20International%20Airport%20Terminal%201&amp;destination=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop"><div class="time">15:00</div><div class="dot"></div><div class="body">
       <h3>숙소 체크인: 살리스버리 YMCA <small class="en">(The Salisbury – YMCA of Hong Kong · 침사추이 호텔)</small></h3>
       <p>짐 풀고 잠깐 쉬기. 페닌슐라 호텔 바로 옆.</p>
@@ -298,7 +302,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
     <li class="stop key food"><div class="time">15:30</div><div class="dot"></div><div class="body">
       <h3>🥧 에그타르트 ① 베이크하우스 침사추이점 <small class="en">(Bakehouse · 요즘 가장 줄이 긴 에그타르트 빵집 · 44 Hankow Rd)</small></h3>
       <p>요즘 홍콩에서 줄이 가장 긴 에그타르트. 사워도우 페이스트리가 바삭해요. 테이크아웃 전용.</p>
-      <p class="dur">⏱ 대기 포함 15–30분 · 1개 <span class="won">약 2,100원</span><small class="hkd">(HK$12.5)</small> · 08:00–21:00 · 카드·옥토퍼스 결제</p>
+      <p class="dur">⏱ 대기 포함 15–30분 · 1개 <span class="won">약 2,100원</span><small class="hkd">(HK$12.5)</small> · 08:00–21:00 · 카드·옥토퍼스 결제</p><p class="pay">💳 결제: <span class="py ok">비자 카드 ⭕</span> <span class="py ok">옥토퍼스 ⭕</span> <span class="py ok">현금 ⭕</span></p>
       <div class="tip">웨이팅 최소화: 오픈(08:00) 30분~1시간 전에 가거나, 사전 주문하면 줄 없이 받을 수 있다는 후기가 있어요. 토요일 오후라 줄이 길면 3일차 피크타워 지점으로.</div>
       <div class="gallery" data-key="eggtart"></div>
       <div class="links"><a href="https://www.bakehouse.hk/locations" target="_blank" rel="noopener">공식 지점·영업시간</a><a class="blog" href="https://m.blog.naver.com/byeolliyou/223721810874" target="_blank" rel="noopener">블로그 후기 (2025.1)</a></div>
@@ -313,12 +317,12 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <div class="links"><a href="https://www.starferry.com.hk/en/service" target="_blank" rel="noopener">스타페리 공식</a><a class="blog" href="https://blog.naver.com/flyserena/224240128364" target="_blank" rel="noopener">블로그: 타는 법 총정리 (2026.4)</a></div>
       <details class="vid" data-yt="GvEGy-92paY" data-start="413"><summary>영상: 스타페리 타는 법</summary><div class="yt"></div><span class="credit">YouTube · 여행습관부부 (2025.12)</span></details>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m ferry">페리</b> 침사추이 → 센트럴 7번 부두 · 약 9분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;daddr=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;destination=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m ferry">페리</b> 침사추이 → 센트럴 7번 부두 · 약 9분</p><p class="pay">💳 결제: <span class="py ok">옥토퍼스 ⭕ 개찰구</span> <span class="py mid">비자: 매표기에서 표 구매</span> <span class="py ok">현금 ⭕</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;daddr=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;destination=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m walk">도보</b> 7번 부두 → 스태추 스퀘어 · 약 12분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;daddr=Statue%20Square%20Central%20Hong%20Kong&amp;dirflg=w&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;destination=Statue%20Square%20Central%20Hong%20Kong&amp;travelmode=walking" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop key"><div class="time">17:30</div><div class="dot"></div><div class="body">
       <h3>센트럴 크리스마스 타운 &amp; 마켓 <small class="en">(스태추 스퀘어 Statue Square · 센트럴 중심 광장)</small></h3>
       <p>스태추 스퀘어 가든의 22m 트리, 열기구 터미널·크리스마스 익스프레스 역 포토존, 크리스마스 마켓.</p>
-      <p class="dur">⏱ 40–60분 · 무료 · 토요일 타운 11:00–23:30, 마켓 12:00–22:00, 조명 18:00부터</p>
+      <p class="dur">⏱ 40–60분 · 무료 · 토요일 타운 11:00–23:30, 마켓 12:00–22:00, 조명 18:00부터</p><p class="pay">💳 결제: <span class="py ok">입장 무료</span> <span class="py mid">마켓 부스는 가게마다 다름 → 현금·옥토퍼스 준비</span></p>
       <details class="todo"><summary>꼭 할 것 · 볼 것</summary><ul><li>18:00 조명 켜지는 순간 트리 앞 사진.</li><li>마켓 음식 부스에서 따뜻한 음료 하나.</li><li>MTR 센트럴역 K 출구 쪽이 입구.</li></ul></details>
       <div class="gallery" data-key="statuesquare"></div>
       <div class="links"><a href="https://www.discoverhongkong.com/eng/events/hong-kong-winterfest/winter-wonderland-in-central.html" target="_blank" rel="noopener">홍콩관광청 공식</a><a class="blog" href="https://blog.naver.com/tripday_log/224478648760" target="_blank" rel="noopener">블로그: 윈터페스트·22m 트리 (2026.11)</a></div>
@@ -328,7 +332,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
     <li class="stop key food"><div class="time">18:20</div><div class="dot"></div><div class="body">
       <h3>🍗 저녁: 얏록 <small class="en">(Yat Lok 一樂燒鵝 · 미쉐린 1스타 거위구이 식당 · 34-38 Stanley St)</small></h3>
       <p>홍콩에서 꼭 먹어야 할 로스트 구스. 거위구이 덮밥이나 쌀국수(라이펀)가 인기. 미드레벨 에스컬레이터 초입 근처.</p>
-      <p class="dur">⏱ 대기 포함 45–60분 · 매일 10:00–20:30 · 현금·옥토퍼스·카카오페이 (카드 X)</p>
+      <p class="dur">⏱ 대기 포함 45–60분 · 매일 10:00–20:30 · 현금·옥토퍼스·카카오페이 (카드 X)</p><p class="pay">💳 결제: <span class="py ok">현금 ⭕</span> <span class="py ok">옥토퍼스 ⭕</span> <span class="py ok">카카오페이 ⭕</span> <span class="py no">신용카드 ❌</span></p>
       <div class="tip">20:30에 문을 닫아서 라이트쇼(19:00–23:00, 30분 간격)는 식사 후에 봐요. 더 빠른 대안: 침차이키(Tsim Chai Kee · 미쉐린 완탕면 가게)(11:00–21:30, 현금·옥토퍼스).</div>
       <div class="links"><a href="https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list" target="_blank" rel="noopener">미쉐린 공식 리스트</a><a class="blog" href="https://m.blog.naver.com/trip_fitness/224253679479" target="_blank" rel="noopener">블로그 후기 (2026.4)</a></div>
     </div></li>
@@ -344,7 +348,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <p>밤배에서 보는 홍콩섬 스카이라인.</p>
       <p class="dur">⛴ 약 9분</p>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m ferry">페리</b> 센트럴 → 침사추이 · 약 9분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;daddr=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;destination=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m ferry">페리</b> 센트럴 → 침사추이 · 약 9분</p><p class="pay">💳 결제: <span class="py ok">옥토퍼스 ⭕ 개찰구</span> <span class="py mid">비자: 매표기에서 표 구매</span> <span class="py ok">현금 ⭕</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;daddr=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Central%20Pier%207%20Star%20Ferry%20Hong%20Kong&amp;destination=Tsim%20Sha%20Tsui%20Star%20Ferry%20Pier&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop key"><div class="time">21:00</div><div class="dot"></div><div class="body">
       <h3>침사추이 라이트쇼 &amp; 야경 산책</h3>
       <p>문화센터·예술박물관·우주박물관 외벽 크리스마스 프로젝션 → 시계탑(Clock Tower) → 스타의 거리(Avenue of Stars · 영화배우 손도장 산책로) → 1881 헤리티지(1881 Heritage · 옛 해경본부를 개조한 쇼핑몰).</p>
@@ -365,7 +369,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
     <li class="stop food"><div class="time">07:30</div><div class="dot"></div><div class="body">
       <h3>🍳 아침: 호주우유공사 <small class="en">(Australia Dairy Company 澳洲牛奶公司 · 차찬텡 아침 식당 · 47 Parkes St, 조던)</small></h3>
       <p>현지인 아침 맛집. 스크램블 에그 토스트 세트 + 우유푸딩. 합석·빠른 회전.</p>
-      <p class="dur">⏱ 30분 · 07:30 오픈 · 현금만</p>
+      <p class="dur">⏱ 30분 · 07:30 오픈 · 현금만</p><p class="pay">💳 결제: <span class="py ok">현금만 ⭕</span> <span class="py no">카드 ❌</span> <span class="py no">옥토퍼스 ❌</span></p>
       <div class="tip">숙소에서 걸어서 약 15분(조던). 식사 후 바로 조던역에서 MTR 탑승.</div>
       <div class="links"><a class="blog" href="https://m.blog.naver.com/poilkj963/223332015664" target="_blank" rel="noopener">블로그 후기 (2024.1)</a></div>
     </div></li>
@@ -376,12 +380,12 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <div class="tip">조기 입장 패스(09:00 입장)를 샀다면 08:00 출발. 없으면 08:45 출발해도 10:00 개장에 맞아요.</div>
       <div class="links"><a href="https://www.mtr.com.hk/en/customer/main/disneyland-resort-line-20th-anniversary.html" target="_blank" rel="noopener">MTR 디즈니선 공식</a></div>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m mtr">MTR</b> 조던역 → 디즈니랜드 리조트역 (환승 2번) · 약 50–60분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Jordan%20Station%20Hong%20Kong&amp;daddr=Disneyland%20Resort%20Station&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Jordan%20Station%20Hong%20Kong&amp;destination=Disneyland%20Resort%20Station&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m mtr">MTR</b> 조던역 → 디즈니랜드 리조트역 (환승 2번) · 약 50–60분</p><p class="pay">💳 결제: <span class="py ok">옥토퍼스 ⭕</span> <span class="py ok">비자 컨택리스 ⭕ 같은 요금</span> <span class="py mid">트래블월렛은 일부 개찰구 오류 후기</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Jordan%20Station%20Hong%20Kong&amp;daddr=Disneyland%20Resort%20Station&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Jordan%20Station%20Hong%20Kong&amp;destination=Disneyland%20Resort%20Station&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m walk">도보</b> 역 → 디즈니랜드 정문 · 약 5분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Disneyland%20Resort%20Station&amp;daddr=Hong%20Kong%20Disneyland%20Park&amp;dirflg=w&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Disneyland%20Resort%20Station&amp;destination=Hong%20Kong%20Disneyland%20Park&amp;travelmode=walking" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop key"><div class="time">09:00</div><div class="dot"></div><div class="body">
       <h3>디즈니랜드 입장 → 겨울왕국부터</h3>
       <p>조기 입장 패스가 있으면 09:00 입장(개장 1시간 전). 겨울왕국 보트 어트랙션 <strong>프로즌 에버 애프터</strong>(Frozen Ever After)와 롤러코스터 <strong>오큰의 썰매</strong>(Wandering Oaken’s Sliding Sleighs)를 먼저 타요. 주말 낮엔 Frozen 대기가 75–120분까지 늘어요.</p>
-      <p class="dur">⏱ 두 개 합쳐 조기 입장이면 약 30분, 일반 입장이면 1.5–2시간</p>
+      <p class="dur">⏱ 두 개 합쳐 조기 입장이면 약 30분, 일반 입장이면 1.5–2시간</p><p class="pay">💳 결제: <span class="py ok">입장권·조기 입장 패스는 클룩 등에서 미리 결제</span> <span class="py mid">파크 안 식당·상점: 카드와 옥토퍼스 둘 다 준비</span></p>
       <details class="todo"><summary>꼭 할 것 · 볼 것 · 먹을 것</summary><ul><li>프로즌 에버 애프터(보트) → 오큰의 썰매(롤러코스터).</li><li>올해 새로 열린 아렌델 윈터 마켓: 스노글로브 가챠, 스노기 핫초코.</li><li>올라프 크리스마스 모먼트 그리팅.</li></ul></details>
       <div class="gallery" data-key="frozen"></div>
       <div class="links"><a href="https://www.hongkongdisneyland.com/calendars/day/2026-12-06/" target="_blank" rel="noopener">12/6 공식 일정표</a><a class="blog" href="https://blog.naver.com/thefouredit/224483491681" target="_blank" rel="noopener">블로그: 월드 오브 프로즌 후기</a><a class="blog" href="https://m.blog.naver.com/ddolmang2z/224236278944" target="_blank" rel="noopener">블로그: 조기 입장 패스 (2026.4)</a></div>
@@ -425,7 +429,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <p>올 때의 역순. 디즈니랜드 리조트역 → 써니베이 → 라이킹 → 침사추이. 쇼 직후 역이 몰리니 기념품 가게 보며 15분 기다렸다 타기.</p>
       <p class="dur">🚇 약 50–60분 · 디즈니선 막차 00:40</p>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m mtr">MTR</b> 디즈니랜드 리조트역 → 침사추이역 (돌아오는 길, 환승 2번) · 약 50–60분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Disneyland%20Resort%20Station&amp;daddr=Tsim%20Sha%20Tsui%20Station&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Disneyland%20Resort%20Station&amp;destination=Tsim%20Sha%20Tsui%20Station&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m mtr">MTR</b> 디즈니랜드 리조트역 → 침사추이역 (돌아오는 길, 환승 2번) · 약 50–60분</p><p class="pay">💳 결제: <span class="py ok">옥토퍼스 ⭕</span> <span class="py ok">비자 컨택리스 ⭕ 같은 요금</span> <span class="py mid">트래블월렛은 일부 개찰구 오류 후기</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Disneyland%20Resort%20Station&amp;daddr=Tsim%20Sha%20Tsui%20Station&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Disneyland%20Resort%20Station&amp;destination=Tsim%20Sha%20Tsui%20Station&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
   </ol>
 </section>
 
@@ -443,7 +447,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <p class="dur">🚕 약 20–30분 · 약 <span class="won">약 17,100–23,900원</span><small class="hkd">(HK$100–140)</small> (기본요금 <span class="won">약 4,900원</span><small class="hkd">(HK$29)</small>, 해저터널 <span class="won">약 4,300원</span><small class="hkd">(HK$25)</small> + 복귀 통행료 <span class="won">약 4,300원</span><small class="hkd">(HK$25)</small>)</p>
       <div class="links"><a href="https://td.gov.hk/en/transport_in_hong_kong/public_transport/taxi/taxi_fare_of_hong_kong" target="_blank" rel="noopener">홍콩 교통국 택시 요금</a></div>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m taxi">택시</b> 숙소 → 홍콩역 · 약 20–30분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;daddr=Hong%20Kong%20Station%20Airport%20Express&amp;dirflg=d&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;destination=Hong%20Kong%20Station%20Airport%20Express&amp;travelmode=driving" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m taxi">택시</b> 숙소 → 홍콩역 · 약 20–30분</p><p class="pay">💳 결제: <span class="py ok">현금 ⭕</span> <span class="py mid">카드·옥토퍼스는 택시마다 다름 → 현금 준비</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;daddr=Hong%20Kong%20Station%20Airport%20Express&amp;dirflg=d&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=The%20Salisbury%20YMCA%20of%20Hong%20Kong&amp;destination=Hong%20Kong%20Station%20Airport%20Express&amp;travelmode=driving" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop key"><div class="time">11:15</div><div class="dot"></div><div class="body">
       <h3>홍콩역 도심 체크인 <small class="en">(In-town Check-in · 공항 가기 전 시내에서 짐 부치기)</small></h3>
       <p>홍콩역 <strong>G층</strong> 도심 체크인 구역 → 개찰구에 클룩 AEL QR 찍고 입장 → 키오스크에서 여권 스캔 → 탑승권·짐표 출력 → 셀프 백드롭.</p>
@@ -452,7 +456,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <div class="links"><a href="https://www.mtr.com.hk/en/customer/services/complom_checkin.html" target="_blank" rel="noopener">MTR 도심 체크인 공식</a><a class="blog" href="https://m.blog.naver.com/fromjtoyou/223788959055" target="_blank" rel="noopener">블로그: 홍콩역 G층 위치 (2025.3)</a></div>
     </div></li>
     <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m walk">도보</b> 홍콩역 → 피크트램 정류장 · 약 15–20분 (오르막)</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Hong%20Kong%20Station%20Airport%20Express&amp;daddr=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&amp;dirflg=w&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hong%20Kong%20Station%20Airport%20Express&amp;destination=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&amp;travelmode=walking" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m peak">피크트램</b> 가든로드 → 피크 · 약 6분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&amp;daddr=The%20Peak%20Tower&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&amp;destination=The%20Peak%20Tower&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m peak">피크트램</b> 가든로드 → 피크 · 약 6분</p><p class="pay">💳 결제: <span class="py ok">클룩 바우처로 미리 결제</span> <span class="py mid">현장 매표소: 카드·현금</span> <span class="py no">개찰구 옥토퍼스 중단(2026.5 보도)</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&amp;daddr=The%20Peak%20Tower&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Peak%20Tram%20Garden%20Road%20Lower%20Terminus&amp;destination=The%20Peak%20Tower&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop key"><div class="time">11:45</div><div class="dot"></div><div class="body">
       <h3>피크트램 → 빅토리아 피크 <small class="en">(Peak Tram · 1888년 개통 산악 트램 / Victoria Peak · 홍콩 최고 전망 산)</small></h3>
       <p>걸어서 가든로드(Garden Road) 하부 정류장(오르막 15–20분) → 산악 트램 6분 → 스카이 테라스 428(Sky Terrace 428 · 피크타워 옥상 전망대) 전망.</p>
@@ -467,7 +471,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
     <li class="stop key food"><div class="time">13:45</div><div class="dot"></div><div class="body">
       <h3>🥟 점심: 팀호완 홍콩역 IFC몰점 <small class="en">(Tim Ho Wan 添好運 · 미쉐린 딤섬 체인 · Hong Kong Station L1)</small></h3>
       <p>미쉐린 빕구르망으로 유명한 딤섬. 차슈바오(소보로 빵 속 달콤한 바비큐 돼지고기)·하가우(투명한 새우만두)·시우마이(돼지고기·새우 만두)는 꼭.</p>
-      <p class="dur">⏱ 1시간 · 09:00–21:00 · 점심 피크 지난 14시 전후는 바로 입장하는 편</p>
+      <p class="dur">⏱ 1시간 · 09:00–21:00 · 점심 피크 지난 14시 전후는 바로 입장하는 편</p><p class="pay">💳 결제: <span class="py ok">비자 카드 ⭕</span> <span class="py ok">트래블월렛 ⭕</span> <span class="py ok">현금 ⭕</span></p>
       <div class="links"><a class="blog" href="https://m.blog.naver.com/hannah9885/223795064533" target="_blank" rel="noopener">블로그 후기 (2025.3)</a></div>
       <div class="gallery" data-key="dimsum"></div>
     </div></li>
@@ -475,7 +479,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
     <li class="stop key"><div class="time">15:00</div><div class="dot"></div><div class="body">
       <h3>미드레벨 에스컬레이터 · 소호 · 타이쿤 <small class="en">(Mid-Levels Escalator · SoHo 카페거리 · Tai Kwun 옛 경찰서 문화공간)</small></h3>
       <p>세계에서 가장 긴 야외 에스컬레이터(800m 이상, 끝까지 약 20분)를 타고 올라가며 벽화 골목·카페 구경 → 타이쿤(옛 경찰서 개조, 무료).</p>
-      <p class="dur">⏱ 1.5시간 · 상행 10:00–24:00</p>
+      <p class="dur">⏱ 1.5시간 · 상행 10:00–24:00</p><p class="pay">💳 결제: <span class="py ok">에스컬레이터·타이쿤 무료</span> <span class="py mid">란퐁유엔·침차이키: 현금·옥토퍼스만</span></p>
       <details class="todo"><summary>꼭 할 것 · 볼 것 · 먹을 것</summary><ul><li>할리우드 로드 쪽 벽화 골목에서 사진.</li><li>타이쿤 중앙 광장(옛 경찰서 연병장)과 감옥 건물.</li><li>🥛 란퐁유엔(Lan Fong Yuen 蘭芳園 · 밀크티 원조 찻집) 소호점 밀크티 (07:30–18:00, 일요일 휴무, 현금·옥토퍼스).</li><li>🍜 배가 남으면 침차이키(Tsim Chai Kee · 완탕면) 한 그릇.</li></ul></details>
       <div class="gallery" data-key="escalator"></div>
       <div class="links"><a href="https://www.td.gov.hk/en/transport_in_hong_kong/pedestrians/hillside_escalator" target="_blank" rel="noopener">교통국 에스컬레이터 운영시간</a><a class="blog" href="https://m.blog.naver.com/ascent_/224100789259" target="_blank" rel="noopener">블로그: 에스컬레이터·타이쿤 코스 (2025.12)</a><a class="blog" href="https://m.blog.naver.com/jjozz/223846104915" target="_blank" rel="noopener">블로그: 란퐁유엔 (2025.4)</a></div>
@@ -486,10 +490,10 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
     <li class="stop key food"><div class="time">16:00</div><div class="dot"></div><div class="body">
       <h3>🥧 에그타르트 ② 타이청 + ③ 산타 나타</h3>
       <p><strong>타이청 베이커리</strong>(Tai Cheong Bakery 泰昌餅家): 1954년부터 이어온 홍콩식 쿠키 크러스트 에그타르트(09:30–19:30). 바로 근처 린드허스트 테라스(Lyndhurst Terrace) 거리의 <strong>산타 나타</strong>(Santa Nata)는 2026년 6월 문을 연 포르투갈식 나타(<span class="won">약 2,400원</span><small class="hkd">(HK$14)</small>).</p>
-      <p class="dur">⏱ 20–30분 · 산타 나타는 10·12·14·<strong>16시</strong>·18시 ‘오븐 벨’에 갓 구운 나타가 나와요 → 16:00에 맞춰 가기</p>
+      <p class="dur">⏱ 20–30분 · 산타 나타는 10·12·14·<strong>16시</strong>·18시 ‘오븐 벨’에 갓 구운 나타가 나와요 → 16:00에 맞춰 가기</p><p class="pay">💳 결제: <span class="py ok">현금 ⭕</span> <span class="py mid">네이버페이(알리페이+) 결제 후기</span> <span class="py mid">산타 나타: 결제 수단 미확인 → 현금 준비</span></p>
       <div class="links"><a class="blog" href="https://m.blog.naver.com/jjingutravel/224379548229" target="_blank" rel="noopener">블로그: 타이청 (2026.8)</a><a class="blog" href="https://m.blog.naver.com/hktb1/224346374232" target="_blank" rel="noopener">홍콩관광청 공식 블로그: 에그타르트 BEST 7 (2026.7)</a></div>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m tram">트램</b> 포팅거 스트리트 → 웨스턴 마켓 · 약 10분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Pottinger%20Street%20Tram%20Stop%20Des%20Voeux%20Road%20Central&amp;daddr=Western%20Market%20Hong%20Kong&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pottinger%20Street%20Tram%20Stop%20Des%20Voeux%20Road%20Central&amp;destination=Western%20Market%20Hong%20Kong&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m tram">트램</b> 포팅거 스트리트 → 웨스턴 마켓 · 약 10분</p><p class="pay">💳 결제: <span class="py ok">옥토퍼스 ⭕</span> <span class="py ok">비자 컨택리스 ⭕</span> <span class="py mid">현금 (거스름돈 없음)</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Pottinger%20Street%20Tram%20Stop%20Des%20Voeux%20Road%20Central&amp;daddr=Western%20Market%20Hong%20Kong&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Pottinger%20Street%20Tram%20Stop%20Des%20Voeux%20Road%20Central&amp;destination=Western%20Market%20Hong%20Kong&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop"><div class="time">16:30</div><div class="dot"></div><div class="body">
       <h3>딩딩 트램 → 웨스턴 마켓 <small class="en">(Hong Kong Tramways 2층 노면전차 · Western Market 셩완 종점)</small></h3>
       <p>포팅거 스트리트(Pottinger Street) 트램 정류장에서 서쪽(셩완 방향) → 2층 맨 앞자리 → 웨스턴 마켓 종점 → 걸어서 홍콩역.</p>
@@ -504,7 +508,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px}
       <p>낮에 찍었던 같은 클룩 AEL QR로 승강장 입장. 짐은 이미 부쳤으니 몸만.</p>
       <p class="dur">🚆 약 24분 · 공항 카운터 마감 19:05 (출발 60분 전)</p>
     </div></li>
-    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m ael">AEL</b> 홍콩역 → 공항 · 약 24분</p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Hong%20Kong%20Station%20Airport%20Express&amp;daddr=Hong%20Kong%20International%20Airport%20Terminal%201&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hong%20Kong%20Station%20Airport%20Express&amp;destination=Hong%20Kong%20International%20Airport%20Terminal%201&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
+    <li class="leg"><div class="time"></div><div class="dot"></div><div class="body"><p class="legt">다음 장소까지 ▸ <b class="m ael">AEL</b> 홍콩역 → 공항 · 약 24분</p><p class="pay">💳 결제: <span class="py ok">클룩 QR로 미리 결제</span> <span class="py ok">옥토퍼스 ⭕ 약 20,500원</span> <span class="py mid">비자 ⭕ 약 22,200원 (더 비쌈)</span></p><iframe class="gmapf" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?saddr=Hong%20Kong%20Station%20Airport%20Express&amp;daddr=Hong%20Kong%20International%20Airport%20Terminal%201&amp;dirflg=r&amp;hl=ko&amp;output=embed" title="구글 지도 경로"></iframe><a class="gopen" href="https://www.google.com/maps/dir/?api=1&amp;origin=Hong%20Kong%20Station%20Airport%20Express&amp;destination=Hong%20Kong%20International%20Airport%20Terminal%201&amp;travelmode=transit" target="_blank" rel="noopener">구글 지도 앱에서 길찾기 열기</a></div></li>
     <li class="stop"><div class="time">17:45</div><div class="dot"></div><div class="body">
       <h3>면세점 &amp; 출국</h3>
       <p>CX426 20:05 출발, 인천 도착 12/8 00:40. 공항 T1 7층 베이크하우스(06:30–23:30), 기화병가에서 마지막 쇼핑.</p>
